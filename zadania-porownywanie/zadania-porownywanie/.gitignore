@@ -1,8 +1,0 @@
-build/
-*.exe
-*.o
-*.obj
-*.pdb
-program
-.vs/
-.vscode/
